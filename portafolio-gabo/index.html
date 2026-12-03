@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabo Ramírez · Diseñador Gráfico</title>
+<meta name="description" content="Portafolio de Gabriel Ramírez: diseño deportivo, identidad visual y fotografía.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#inicio" aria-label="Ir al inicio">GR</a>
+  <nav aria-label="Principal">
+    <a href="#recorrido">Recorrido</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
+  </nav>
+</header>
+<main>
+  <section id="inicio" class="hero">
+    <img src="assets/img/avatar.png" alt="Avatar de Gabo: lentes redondos, pelo rizado y sudadera negra">
+    <div>
+      <h1 class="bub" data-alt>Hola, soy Gabo</h1>
+      <p>Diseñador gráfico freelancer. Piezas con carácter, ritmo y claridad.</p>
+      <a class="btn" href="#recorrido">Empezar recorrido</a>
+    </div>
+  </section>
+
+  <section id="recorrido" class="recorrido">
+    <div class="rhead"><div class="cabeza" role="img" aria-label="Gabo, tu guía"></div><h2 class="bub" data-alt>Elige tu ruta</h2></div>
+    <ol class="ruta" id="ruta">
+      <svg class="camino" viewBox="0 0 900 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 105H150C250 105 350 161 450 161S650 105 750 105H900"/></svg>
+    </ol>
+  </section>
+
+  <section id="vista" class="vista" hidden></section>
+
+  <section id="sobre-mi" class="sobre">
+    <div class="cabeza" role="img" aria-label="Cabeza del avatar de Gabo"></div>
+    <div>
+      <h2 class="bub" data-alt>Sobre mí</h2>
+      <p id="bio"></p>
+      <ul class="pills" id="esp"></ul>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2 class="bub" data-alt>Hablemos</h2>
+    <p>Cuéntame tu proyecto y vemos cómo darle forma.</p>
+    <div class="links" id="links"></div>
+    <small>© 2026 Gabriel Ramírez</small>
+  </section>
+</main>
+<dialog id="modal" aria-label="Detalle del proyecto"></dialog>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

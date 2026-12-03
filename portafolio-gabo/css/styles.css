@@ -1,0 +1,98 @@
+:root{--azur:#0066FF;--noche:#151B3D;--sol:#FFE14D;--hueso:#F7F5EF;--r:28px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:400 1.05rem/1.6 Poppins,system-ui,sans-serif;color:var(--noche);background:var(--hueso)}
+img{max-width:100%}
+.bub{font-family:'Bagel Fat One',Poppins,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+
+/* Cabecera y logo sticker */
+.top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.55rem clamp(1rem,4vw,2.5rem);background:var(--noche)}
+.logo{font:1.7rem/1 'Bagel Fat One',sans-serif;color:var(--azur);text-decoration:none;transform:rotate(-6deg);text-shadow:2px 0 #fff,-2px 0 #fff,0 2px #fff,0 -2px #fff,2px 2px #fff,-2px -2px #fff,2px -2px #fff,-2px 2px #fff,0 5px 0 rgba(255,255,255,.3)}
+.top nav{display:flex;gap:.3rem}
+.top nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:.35rem .85rem;border-radius:999px}
+.top nav a:hover{background:var(--sol);color:var(--noche)}
+
+/* Portada */
+.hero{background:var(--azur);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:2rem;padding:clamp(2rem,6vw,5rem) clamp(1rem,5vw,4rem);border-radius:0 0 48px 48px}
+.hero img{justify-self:center;width:100%;max-width:520px;border:4px solid #fff;border-radius:36px;order:2}
+.hero h1{font-size:clamp(3rem,9vw,6.5rem);text-shadow:0 5px 0 var(--noche)}
+.hero p{margin:1.2rem 0 1.8rem;max-width:30ch;font-size:1.2rem}
+.btn{display:inline-block;background:var(--sol);color:var(--noche);font-weight:600;text-decoration:none;padding:.8rem 1.6rem;border:3px solid var(--noche);border-radius:999px;transition:transform .2s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+
+/* Recorrido */
+.recorrido{padding:clamp(2.5rem,7vw,5rem) clamp(1rem,5vw,4rem)}
+.rhead{display:flex;align-items:center;gap:1rem;margin-bottom:2rem}
+.rhead h2{font-size:clamp(2.2rem,6vw,4rem);color:var(--azur)}
+.cabeza{width:84px;height:84px;flex:none;border-radius:50%;border:4px solid var(--noche);background:var(--azur) url(../assets/img/avatar.png) 48% 12%/300% no-repeat}
+.ruta{list-style:none;padding:0;position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.camino{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.camino path{fill:none;stroke:var(--noche);stroke-width:4;stroke-dasharray:2 12;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.ruta li{position:relative;z-index:1}
+.ruta li:nth-of-type(2){margin-top:3.5rem}
+.est{display:flex;flex-direction:column;gap:.3rem;min-height:210px;padding:1.4rem;border:4px solid var(--noche);border-radius:var(--r);background:var(--c);color:var(--noche);text-decoration:none;transition:transform .2s}
+.est:hover{transform:translateY(-6px) rotate(-1deg)}
+.est strong{font-size:clamp(1.6rem,3vw,2.1rem);margin-top:auto}
+.star{font-size:2.6rem;line-height:1}
+
+/* Vista de sección */
+.vista{padding:0 clamp(.75rem,4vw,3rem) 3rem}
+.marco{background:var(--noche);color:#fff;border:4px solid #fff;box-shadow:0 0 0 4px var(--noche);border-radius:44px;padding:clamp(1.2rem,4vw,3rem)}
+.cap{display:inline-block;background:var(--c);color:var(--noche);border:4px solid #fff;border-radius:999px;padding:.15em .7em;font-size:clamp(1.8rem,5vw,3.2rem)}
+.marco>p{margin:1rem 0 2rem;max-width:52ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:1.2rem}
+.card{display:flex;flex-direction:column;gap:.7rem;padding:.6rem .6rem 1rem;border:0;border-radius:24px;background:var(--hueso);color:var(--noche);font:600 1rem Poppins,sans-serif;text-align:left;cursor:pointer;transition:transform .2s}
+.card:hover{transform:translateY(-5px)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;display:block}
+.card span{padding:0 .5rem}
+.vnav{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;margin-top:2rem}
+.vnav a{background:var(--sol);color:var(--noche);font-weight:600;text-decoration:none;padding:.55rem 1.2rem;border-radius:999px}
+
+/* Sobre mí y contacto */
+.sobre{background:var(--azur);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:2rem;padding:clamp(2.5rem,7vw,5rem) clamp(1rem,5vw,4rem);border-radius:48px 48px 0 0}
+.sobre .cabeza{width:clamp(130px,22vw,220px);height:clamp(130px,22vw,220px);border-color:#fff}
+.sobre>div:last-child{flex:1 1 320px}
+.sobre h2{font-size:clamp(2.2rem,6vw,4rem);text-shadow:0 4px 0 var(--noche)}
+.sobre p{max-width:60ch;margin:1rem 0 1.4rem}
+.pills{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0}
+.pills li{color:var(--noche);font-weight:600;font-size:.95rem;padding:.3rem 1rem;border:3px solid var(--noche);border-radius:999px}
+.contacto{background:var(--noche);color:#fff;text-align:center;padding:clamp(2.5rem,7vw,4.5rem) 1rem 1.5rem}
+.contacto h2{font-size:clamp(2.2rem,6vw,4rem);color:var(--sol)}
+.contacto p{margin:.8rem 0 1.6rem}
+.links{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-bottom:2.5rem}
+.links a{background:#fff;color:var(--noche);font-weight:600;text-decoration:none;padding:.65rem 1.3rem;border-radius:999px;transition:background .2s}
+.links a:hover{background:var(--sol)}
+.contacto small{opacity:.7}
+
+/* Detalle de proyecto */
+dialog{width:100%;max-width:min(900px,94vw);max-height:92vh;padding:0;border:4px solid var(--noche);border-radius:32px;background:var(--hueso);color:var(--noche);overflow:auto}
+dialog::backdrop{background:rgba(21,27,61,.8)}
+.mbody{padding:1rem 1rem 1.6rem}
+.mbody img{width:100%;max-height:62vh;object-fit:cover;border-radius:20px;display:block}
+.mbody h3{font:400 clamp(1.8rem,4vw,2.6rem)/1.1 'Bagel Fat One',sans-serif;margin:1rem 0 .6rem}
+.tag{display:inline-block;background:var(--c);border:3px solid var(--noche);border-radius:999px;padding:.1rem .9rem;font-weight:600;font-size:.9rem}
+.mbody p{margin-top:.9rem;max-width:62ch}
+.x{position:absolute;top:1.4rem;right:1.4rem;z-index:2;width:44px;height:44px;border-radius:50%;border:3px solid var(--noche);background:var(--sol);font:700 1.1rem Poppins,sans-serif;cursor:pointer}
+
+/* Móvil: el camino se vuelve vertical */
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;border-radius:0 0 32px 32px}
+  .hero img{order:0;max-width:340px}
+  .top nav a{padding:.3rem .6rem;font-size:.8rem}
+  .camino{display:none}
+  .ruta{grid-template-columns:1fr;gap:1.2rem}
+  .ruta::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:4px dashed var(--noche)}
+  .ruta li:nth-of-type(2){margin-top:0}
+  .est{min-height:150px}
+  .marco{border-radius:32px}
+  .sobre{border-radius:32px 32px 0 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Galería del detalle */
+.gal{position:relative}
+.mbody .gal img{aspect-ratio:4/3;max-height:62vh;object-fit:contain;background:var(--noche)}
+.flecha{position:absolute;top:50%;translate:0 -50%;width:48px;height:48px;border-radius:50%;border:3px solid var(--noche);background:var(--sol);color:var(--noche);font:700 1.6rem/1 Poppins,sans-serif;cursor:pointer}
+.flecha.izq{left:.7rem}.flecha.der{right:.7rem}
+.gal .n{position:absolute;right:.8rem;bottom:.8rem;background:var(--hueso);border:3px solid var(--noche);border-radius:999px;padding:0 .8rem;font-weight:600;font-size:.9rem}
